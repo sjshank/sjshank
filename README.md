@@ -12,7 +12,7 @@
 
 </div>
 
-I like making useful things for the web, trying out new tools, and turning small ideas into projects. Lately I've been exploring AI-assisted development, frontend experiments, and the occasional blockchain idea.
+I like making useful things for the web, trying out new tools, and turning small ideas into projects. Lately I've been exploring AI-assisted development, Generative AI, Frontend experiments, and the occasional Blockchain idea.
 
 ## 🌱 Things I enjoy
 
@@ -35,7 +35,7 @@ I like making useful things for the web, trying out new tools, and turning small
 - **Patterns & architecture:** Modular monoliths, micro-frontends (Single-SPA), clean/layered/feature architecture, design systems, pnpm, Turborepo, Storybook, frontend system design.
 - **State & data:** Zustand, TanStack Query, TanStack Table, TanStack Router, Redux, React Hooks, React Context, React Hook Form, Zod, REST APIs, GraphQL (basics), OAuth 2.0 (PKCE).
 - **Quality & performance:** React Compiler, SSR, CSR, SSG, code splitting, lazy loading, tree shaking, caching, SEO, web accessibility, Vite, Vitest, React Testing Library, Webpack, ESLint, Prettier, CI/CD, release management, TDD, BDD, SOLID, DRY.
-- **Cloud, backend & AI:** Node.js, Express.js, AWS Lambda, API Gateway, S3, CloudFront, Cognito, WAF, Cloudflare, AI-assisted development, prompt engineering, Claude Code, GitHub Copilot, Copilot instructions, AI agents.
+- **Cloud, backend & AI:** Node.js, Express.js, AWS Lambda, API Gateway, S3, CloudFront, Cognito, WAF, Cloudflare, AI-assisted development, Generative AI, prompt engineering, Claude Code, GitHub Copilot, Copilot instructions, AI agents.
 - **Also explored:** GitHub Actions, Git, Bitbucket, Web3.js, blockchain, Hyperledger Fabric, Babel, Backbone.js, Bootstrap, Chart.js, Gulp, Java, MongoDB, Microsoft SQL Server (MSSQL), Oracle, Spring, PostgreSQL (beginner), Drizzle.
 
 <div align="center">
